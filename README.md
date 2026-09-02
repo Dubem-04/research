@@ -1,4 +1,4 @@
-# my_learning
+# research
 
 A structured log of reproducing foundational and advanced AI/ML papers from scratch — building research skills (reading papers, translating math to code, debugging, ablations) as part of my path toward becoming an AI researcher.
 
